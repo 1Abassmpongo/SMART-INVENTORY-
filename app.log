@@ -1,0 +1,564 @@
+2026-06-18 17:58:14 [127.0.0.1][-][663nc9v0n64vo9mojjsfb45unu][error][yii\base\UnknownPropertyException] yii\base\UnknownPropertyException: Getting unknown property: app\models\ContactForm::verifyCode in C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Component.php:157
+Stack trace:
+#0 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\helpers\BaseHtml.php(2296): yii\base\Component->__get('verifyCode')
+#1 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\helpers\BaseHtml.php(1388): yii\helpers\BaseHtml::getAttributeValue(Object(app\models\ContactForm), 'verifyCode')
+#2 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\widgets\InputWidget.php(105): yii\helpers\BaseHtml::activeInput('text', Object(app\models\ContactForm), 'verifyCode', Array)
+#3 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\captcha\Captcha.php(106): yii\widgets\InputWidget->renderInputHtml('text')
+#4 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Widget.php(148): yii\captcha\Captcha->run()
+#5 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\widgets\ActiveField.php(797): yii\base\Widget::widget(Array)
+#6 C:\Users\zawad\OneDrive\Desktop\smart inventory\views\site\contact.php(143): yii\widgets\ActiveField->widget('yii\\captcha\\Cap...', Array)
+#7 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(345): require('C:\\Users\\zawad\\...')
+#8 [internal function]: yii\base\View->yii\base\{closure}('C:\\Users\\zawad\\...', Array)
+#9 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#10 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\Users\\zawad\\...', Array)
+#11 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(156): yii\base\View->renderFile('C:\\Users\\zawad\\...', Array, Object(app\controllers\SiteController))
+#12 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Controller.php(423): yii\base\View->render('contact', Array, Object(app\controllers\SiteController))
+#13 C:\Users\zawad\OneDrive\Desktop\smart inventory\controllers\SiteController.php(147): yii\base\Controller->render('contact', Array)
+#14 [internal function]: app\controllers\SiteController->actionContact()
+#15 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#16 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#17 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('contact', Array)
+#18 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site/contact', Array)
+#19 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#20 C:\Users\zawad\OneDrive\Desktop\smart inventory\web\index.php(14): yii\base\Application->run()
+#21 {main}
+2026-06-18 17:58:14 [127.0.0.1][-][663nc9v0n64vo9mojjsfb45unu][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => 'd56b712b3301fbb087dd8403755fe2ef06c42a7d623883b1849b6d1b12d3176fa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"dUJarnjqIpGt-_dmhjXFvKMkvvSVaxg1\";}'
+    'PHPSESSID' => '663nc9v0n64vo9mojjsfb45unu'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://smart-inventory.test/dashboard/index'
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'smart-inventory.test'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://smart-inventory.test/site/login'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_COOKIE' => '_csrf=d56b712b3301fbb087dd8403755fe2ef06c42a7d623883b1849b6d1b12d3176fa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22dUJarnjqIpGt-_dmhjXFvKMkvvSVaxg1%22%3B%7D; PHPSESSID=663nc9v0n64vo9mojjsfb45unu'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Users\\zawad\\AppData\\Local\\Programs\\Python\\Launcher\\;C:\\Users\\zawad\\AppData\\Local\\Microsoft\\WindowsApps;D:\\PyCharm 2026.1.1\\bin;C:\\Users\\zawad\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => ''
+    'SERVER_SOFTWARE' => 'Apache/2.4.66 (Win64) OpenSSL/3.0.18 PHP/8.3.30'
+    'SERVER_NAME' => 'smart-inventory.test'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/laragon/www/smart-inventory/web'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/laragon/www/smart-inventory/web'
+    'SERVER_ADMIN' => 'you@example.com'
+    'SCRIPT_FILENAME' => 'C:/laragon/www/smart-inventory/web/index.php'
+    'REMOTE_PORT' => '55313'
+    'REDIRECT_URL' => '/site/contact'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/site/contact'
+    'SCRIPT_NAME' => '/index.php'
+    'PHP_SELF' => '/index.php'
+    'REQUEST_TIME_FLOAT' => 1781805494.0511
+    'REQUEST_TIME' => 1781805494
+]
+2026-06-18 17:59:48 [127.0.0.1][-][663nc9v0n64vo9mojjsfb45unu][error][yii\base\UnknownPropertyException] yii\base\UnknownPropertyException: Getting unknown property: app\models\ContactForm::verifyCode in C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Component.php:157
+Stack trace:
+#0 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\helpers\BaseHtml.php(2296): yii\base\Component->__get('verifyCode')
+#1 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\helpers\BaseHtml.php(1388): yii\helpers\BaseHtml::getAttributeValue(Object(app\models\ContactForm), 'verifyCode')
+#2 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\widgets\InputWidget.php(105): yii\helpers\BaseHtml::activeInput('text', Object(app\models\ContactForm), 'verifyCode', Array)
+#3 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\captcha\Captcha.php(106): yii\widgets\InputWidget->renderInputHtml('text')
+#4 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Widget.php(148): yii\captcha\Captcha->run()
+#5 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\widgets\ActiveField.php(797): yii\base\Widget::widget(Array)
+#6 C:\Users\zawad\OneDrive\Desktop\smart inventory\views\site\contact.php(143): yii\widgets\ActiveField->widget('yii\\captcha\\Cap...', Array)
+#7 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(345): require('C:\\Users\\zawad\\...')
+#8 [internal function]: yii\base\View->yii\base\{closure}('C:\\Users\\zawad\\...', Array)
+#9 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#10 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\Users\\zawad\\...', Array)
+#11 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(156): yii\base\View->renderFile('C:\\Users\\zawad\\...', Array, Object(app\controllers\SiteController))
+#12 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Controller.php(423): yii\base\View->render('contact', Array, Object(app\controllers\SiteController))
+#13 C:\Users\zawad\OneDrive\Desktop\smart inventory\controllers\SiteController.php(147): yii\base\Controller->render('contact', Array)
+#14 [internal function]: app\controllers\SiteController->actionContact()
+#15 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#16 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#17 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('contact', Array)
+#18 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site/contact', Array)
+#19 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#20 C:\Users\zawad\OneDrive\Desktop\smart inventory\web\index.php(14): yii\base\Application->run()
+#21 {main}
+2026-06-18 17:59:48 [127.0.0.1][-][663nc9v0n64vo9mojjsfb45unu][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => 'd56b712b3301fbb087dd8403755fe2ef06c42a7d623883b1849b6d1b12d3176fa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"dUJarnjqIpGt-_dmhjXFvKMkvvSVaxg1\";}'
+    'PHPSESSID' => '663nc9v0n64vo9mojjsfb45unu'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://smart-inventory.test/dashboard/index'
+    '__captcha/site/captcha' => 'oldaaog'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'smart-inventory.test'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://smart-inventory.test/site/contact'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_COOKIE' => '_csrf=d56b712b3301fbb087dd8403755fe2ef06c42a7d623883b1849b6d1b12d3176fa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22dUJarnjqIpGt-_dmhjXFvKMkvvSVaxg1%22%3B%7D; PHPSESSID=663nc9v0n64vo9mojjsfb45unu'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Users\\zawad\\AppData\\Local\\Programs\\Python\\Launcher\\;C:\\Users\\zawad\\AppData\\Local\\Microsoft\\WindowsApps;D:\\PyCharm 2026.1.1\\bin;C:\\Users\\zawad\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => ''
+    'SERVER_SOFTWARE' => 'Apache/2.4.66 (Win64) OpenSSL/3.0.18 PHP/8.3.30'
+    'SERVER_NAME' => 'smart-inventory.test'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/laragon/www/smart-inventory/web'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/laragon/www/smart-inventory/web'
+    'SERVER_ADMIN' => 'you@example.com'
+    'SCRIPT_FILENAME' => 'C:/laragon/www/smart-inventory/web/index.php'
+    'REMOTE_PORT' => '55342'
+    'REDIRECT_URL' => '/site/contact'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/site/contact'
+    'SCRIPT_NAME' => '/index.php'
+    'PHP_SELF' => '/index.php'
+    'REQUEST_TIME_FLOAT' => 1781805588.183
+    'REQUEST_TIME' => 1781805588
+]
+2026-06-18 17:59:50 [127.0.0.1][-][663nc9v0n64vo9mojjsfb45unu][error][yii\base\UnknownPropertyException] yii\base\UnknownPropertyException: Getting unknown property: app\models\ContactForm::verifyCode in C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Component.php:157
+Stack trace:
+#0 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\helpers\BaseHtml.php(2296): yii\base\Component->__get('verifyCode')
+#1 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\helpers\BaseHtml.php(1388): yii\helpers\BaseHtml::getAttributeValue(Object(app\models\ContactForm), 'verifyCode')
+#2 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\widgets\InputWidget.php(105): yii\helpers\BaseHtml::activeInput('text', Object(app\models\ContactForm), 'verifyCode', Array)
+#3 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\captcha\Captcha.php(106): yii\widgets\InputWidget->renderInputHtml('text')
+#4 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Widget.php(148): yii\captcha\Captcha->run()
+#5 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\widgets\ActiveField.php(797): yii\base\Widget::widget(Array)
+#6 C:\Users\zawad\OneDrive\Desktop\smart inventory\views\site\contact.php(143): yii\widgets\ActiveField->widget('yii\\captcha\\Cap...', Array)
+#7 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(345): require('C:\\Users\\zawad\\...')
+#8 [internal function]: yii\base\View->yii\base\{closure}('C:\\Users\\zawad\\...', Array)
+#9 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#10 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\Users\\zawad\\...', Array)
+#11 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(156): yii\base\View->renderFile('C:\\Users\\zawad\\...', Array, Object(app\controllers\SiteController))
+#12 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Controller.php(423): yii\base\View->render('contact', Array, Object(app\controllers\SiteController))
+#13 C:\Users\zawad\OneDrive\Desktop\smart inventory\controllers\SiteController.php(147): yii\base\Controller->render('contact', Array)
+#14 [internal function]: app\controllers\SiteController->actionContact()
+#15 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#16 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#17 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('contact', Array)
+#18 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site/contact', Array)
+#19 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#20 C:\Users\zawad\OneDrive\Desktop\smart inventory\web\index.php(14): yii\base\Application->run()
+#21 {main}
+2026-06-18 17:59:50 [127.0.0.1][-][663nc9v0n64vo9mojjsfb45unu][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => 'd56b712b3301fbb087dd8403755fe2ef06c42a7d623883b1849b6d1b12d3176fa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"dUJarnjqIpGt-_dmhjXFvKMkvvSVaxg1\";}'
+    'PHPSESSID' => '663nc9v0n64vo9mojjsfb45unu'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://smart-inventory.test/dashboard/index'
+    '__captcha/site/captcha' => 'oldaaog'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'smart-inventory.test'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://smart-inventory.test/site/contact'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_COOKIE' => '_csrf=d56b712b3301fbb087dd8403755fe2ef06c42a7d623883b1849b6d1b12d3176fa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22dUJarnjqIpGt-_dmhjXFvKMkvvSVaxg1%22%3B%7D; PHPSESSID=663nc9v0n64vo9mojjsfb45unu'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Users\\zawad\\AppData\\Local\\Programs\\Python\\Launcher\\;C:\\Users\\zawad\\AppData\\Local\\Microsoft\\WindowsApps;D:\\PyCharm 2026.1.1\\bin;C:\\Users\\zawad\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => ''
+    'SERVER_SOFTWARE' => 'Apache/2.4.66 (Win64) OpenSSL/3.0.18 PHP/8.3.30'
+    'SERVER_NAME' => 'smart-inventory.test'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/laragon/www/smart-inventory/web'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/laragon/www/smart-inventory/web'
+    'SERVER_ADMIN' => 'you@example.com'
+    'SCRIPT_FILENAME' => 'C:/laragon/www/smart-inventory/web/index.php'
+    'REMOTE_PORT' => '55343'
+    'REDIRECT_URL' => '/site/contact'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/site/contact'
+    'SCRIPT_NAME' => '/index.php'
+    'PHP_SELF' => '/index.php'
+    'REQUEST_TIME_FLOAT' => 1781805590.6928
+    'REQUEST_TIME' => 1781805590
+]
+2026-06-18 18:01:58 [127.0.0.1][-][663nc9v0n64vo9mojjsfb45unu][error][yii\base\UnknownPropertyException] yii\base\UnknownPropertyException: Getting unknown property: app\models\ContactForm::verifyCode in C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Component.php:157
+Stack trace:
+#0 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\helpers\BaseHtml.php(2296): yii\base\Component->__get('verifyCode')
+#1 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\helpers\BaseHtml.php(1388): yii\helpers\BaseHtml::getAttributeValue(Object(app\models\ContactForm), 'verifyCode')
+#2 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\widgets\InputWidget.php(105): yii\helpers\BaseHtml::activeInput('text', Object(app\models\ContactForm), 'verifyCode', Array)
+#3 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\captcha\Captcha.php(106): yii\widgets\InputWidget->renderInputHtml('text')
+#4 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Widget.php(148): yii\captcha\Captcha->run()
+#5 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\widgets\ActiveField.php(797): yii\base\Widget::widget(Array)
+#6 C:\Users\zawad\OneDrive\Desktop\smart inventory\views\site\contact.php(143): yii\widgets\ActiveField->widget('yii\\captcha\\Cap...', Array)
+#7 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(345): require('C:\\Users\\zawad\\...')
+#8 [internal function]: yii\base\View->yii\base\{closure}('C:\\Users\\zawad\\...', Array)
+#9 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#10 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\Users\\zawad\\...', Array)
+#11 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(156): yii\base\View->renderFile('C:\\Users\\zawad\\...', Array, Object(app\controllers\SiteController))
+#12 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Controller.php(423): yii\base\View->render('contact', Array, Object(app\controllers\SiteController))
+#13 C:\Users\zawad\OneDrive\Desktop\smart inventory\controllers\SiteController.php(147): yii\base\Controller->render('contact', Array)
+#14 [internal function]: app\controllers\SiteController->actionContact()
+#15 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#16 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#17 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('contact', Array)
+#18 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site/contact', Array)
+#19 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#20 C:\Users\zawad\OneDrive\Desktop\smart inventory\web\index.php(14): yii\base\Application->run()
+#21 {main}
+2026-06-18 18:01:58 [127.0.0.1][-][663nc9v0n64vo9mojjsfb45unu][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => 'd56b712b3301fbb087dd8403755fe2ef06c42a7d623883b1849b6d1b12d3176fa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"dUJarnjqIpGt-_dmhjXFvKMkvvSVaxg1\";}'
+    'PHPSESSID' => '663nc9v0n64vo9mojjsfb45unu'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://smart-inventory.test/dashboard/index'
+    '__captcha/site/captcha' => 'oldaaog'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'smart-inventory.test'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://smart-inventory.test/site/login'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_COOKIE' => '_csrf=d56b712b3301fbb087dd8403755fe2ef06c42a7d623883b1849b6d1b12d3176fa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22dUJarnjqIpGt-_dmhjXFvKMkvvSVaxg1%22%3B%7D; PHPSESSID=663nc9v0n64vo9mojjsfb45unu'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Users\\zawad\\AppData\\Local\\Programs\\Python\\Launcher\\;C:\\Users\\zawad\\AppData\\Local\\Microsoft\\WindowsApps;D:\\PyCharm 2026.1.1\\bin;C:\\Users\\zawad\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => ''
+    'SERVER_SOFTWARE' => 'Apache/2.4.66 (Win64) OpenSSL/3.0.18 PHP/8.3.30'
+    'SERVER_NAME' => 'smart-inventory.test'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/laragon/www/smart-inventory/web'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/laragon/www/smart-inventory/web'
+    'SERVER_ADMIN' => 'you@example.com'
+    'SCRIPT_FILENAME' => 'C:/laragon/www/smart-inventory/web/index.php'
+    'REMOTE_PORT' => '55362'
+    'REDIRECT_URL' => '/site/contact'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/site/contact'
+    'SCRIPT_NAME' => '/index.php'
+    'PHP_SELF' => '/index.php'
+    'REQUEST_TIME_FLOAT' => 1781805718.3732
+    'REQUEST_TIME' => 1781805718
+]
+2026-06-18 18:02:04 [127.0.0.1][-][663nc9v0n64vo9mojjsfb45unu][error][yii\base\UnknownPropertyException] yii\base\UnknownPropertyException: Getting unknown property: app\models\ContactForm::verifyCode in C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Component.php:157
+Stack trace:
+#0 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\helpers\BaseHtml.php(2296): yii\base\Component->__get('verifyCode')
+#1 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\helpers\BaseHtml.php(1388): yii\helpers\BaseHtml::getAttributeValue(Object(app\models\ContactForm), 'verifyCode')
+#2 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\widgets\InputWidget.php(105): yii\helpers\BaseHtml::activeInput('text', Object(app\models\ContactForm), 'verifyCode', Array)
+#3 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\captcha\Captcha.php(106): yii\widgets\InputWidget->renderInputHtml('text')
+#4 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Widget.php(148): yii\captcha\Captcha->run()
+#5 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\widgets\ActiveField.php(797): yii\base\Widget::widget(Array)
+#6 C:\Users\zawad\OneDrive\Desktop\smart inventory\views\site\contact.php(143): yii\widgets\ActiveField->widget('yii\\captcha\\Cap...', Array)
+#7 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(345): require('C:\\Users\\zawad\\...')
+#8 [internal function]: yii\base\View->yii\base\{closure}('C:\\Users\\zawad\\...', Array)
+#9 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#10 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\Users\\zawad\\...', Array)
+#11 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(156): yii\base\View->renderFile('C:\\Users\\zawad\\...', Array, Object(app\controllers\SiteController))
+#12 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Controller.php(423): yii\base\View->render('contact', Array, Object(app\controllers\SiteController))
+#13 C:\Users\zawad\OneDrive\Desktop\smart inventory\controllers\SiteController.php(147): yii\base\Controller->render('contact', Array)
+#14 [internal function]: app\controllers\SiteController->actionContact()
+#15 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#16 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#17 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('contact', Array)
+#18 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site/contact', Array)
+#19 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#20 C:\Users\zawad\OneDrive\Desktop\smart inventory\web\index.php(14): yii\base\Application->run()
+#21 {main}
+2026-06-18 18:02:04 [127.0.0.1][-][663nc9v0n64vo9mojjsfb45unu][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => 'd56b712b3301fbb087dd8403755fe2ef06c42a7d623883b1849b6d1b12d3176fa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"dUJarnjqIpGt-_dmhjXFvKMkvvSVaxg1\";}'
+    'PHPSESSID' => '663nc9v0n64vo9mojjsfb45unu'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://smart-inventory.test/dashboard/index'
+    '__captcha/site/captcha' => 'oldaaog'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'smart-inventory.test'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://smart-inventory.test/site/login'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_COOKIE' => '_csrf=d56b712b3301fbb087dd8403755fe2ef06c42a7d623883b1849b6d1b12d3176fa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22dUJarnjqIpGt-_dmhjXFvKMkvvSVaxg1%22%3B%7D; PHPSESSID=663nc9v0n64vo9mojjsfb45unu'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Users\\zawad\\AppData\\Local\\Programs\\Python\\Launcher\\;C:\\Users\\zawad\\AppData\\Local\\Microsoft\\WindowsApps;D:\\PyCharm 2026.1.1\\bin;C:\\Users\\zawad\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => ''
+    'SERVER_SOFTWARE' => 'Apache/2.4.66 (Win64) OpenSSL/3.0.18 PHP/8.3.30'
+    'SERVER_NAME' => 'smart-inventory.test'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/laragon/www/smart-inventory/web'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/laragon/www/smart-inventory/web'
+    'SERVER_ADMIN' => 'you@example.com'
+    'SCRIPT_FILENAME' => 'C:/laragon/www/smart-inventory/web/index.php'
+    'REMOTE_PORT' => '55370'
+    'REDIRECT_URL' => '/site/contact'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/site/contact'
+    'SCRIPT_NAME' => '/index.php'
+    'PHP_SELF' => '/index.php'
+    'REQUEST_TIME_FLOAT' => 1781805724.3023
+    'REQUEST_TIME' => 1781805724
+]
+2026-06-18 18:02:06 [127.0.0.1][-][663nc9v0n64vo9mojjsfb45unu][error][yii\base\UnknownPropertyException] yii\base\UnknownPropertyException: Getting unknown property: app\models\ContactForm::verifyCode in C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Component.php:157
+Stack trace:
+#0 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\helpers\BaseHtml.php(2296): yii\base\Component->__get('verifyCode')
+#1 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\helpers\BaseHtml.php(1388): yii\helpers\BaseHtml::getAttributeValue(Object(app\models\ContactForm), 'verifyCode')
+#2 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\widgets\InputWidget.php(105): yii\helpers\BaseHtml::activeInput('text', Object(app\models\ContactForm), 'verifyCode', Array)
+#3 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\captcha\Captcha.php(106): yii\widgets\InputWidget->renderInputHtml('text')
+#4 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Widget.php(148): yii\captcha\Captcha->run()
+#5 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\widgets\ActiveField.php(797): yii\base\Widget::widget(Array)
+#6 C:\Users\zawad\OneDrive\Desktop\smart inventory\views\site\contact.php(143): yii\widgets\ActiveField->widget('yii\\captcha\\Cap...', Array)
+#7 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(345): require('C:\\Users\\zawad\\...')
+#8 [internal function]: yii\base\View->yii\base\{closure}('C:\\Users\\zawad\\...', Array)
+#9 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(350): call_user_func_array(Object(Closure), Array)
+#10 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(257): yii\base\View->renderPhpFile('C:\\Users\\zawad\\...', Array)
+#11 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\View.php(156): yii\base\View->renderFile('C:\\Users\\zawad\\...', Array, Object(app\controllers\SiteController))
+#12 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Controller.php(423): yii\base\View->render('contact', Array, Object(app\controllers\SiteController))
+#13 C:\Users\zawad\OneDrive\Desktop\smart inventory\controllers\SiteController.php(147): yii\base\Controller->render('contact', Array)
+#14 [internal function]: app\controllers\SiteController->actionContact()
+#15 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#16 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#17 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('contact', Array)
+#18 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site/contact', Array)
+#19 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#20 C:\Users\zawad\OneDrive\Desktop\smart inventory\web\index.php(14): yii\base\Application->run()
+#21 {main}
+2026-06-18 18:02:06 [127.0.0.1][-][663nc9v0n64vo9mojjsfb45unu][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => 'd56b712b3301fbb087dd8403755fe2ef06c42a7d623883b1849b6d1b12d3176fa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"dUJarnjqIpGt-_dmhjXFvKMkvvSVaxg1\";}'
+    'PHPSESSID' => '663nc9v0n64vo9mojjsfb45unu'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://smart-inventory.test/dashboard/index'
+    '__captcha/site/captcha' => 'oldaaog'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'smart-inventory.test'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://smart-inventory.test/site/login'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_COOKIE' => '_csrf=d56b712b3301fbb087dd8403755fe2ef06c42a7d623883b1849b6d1b12d3176fa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22dUJarnjqIpGt-_dmhjXFvKMkvvSVaxg1%22%3B%7D; PHPSESSID=663nc9v0n64vo9mojjsfb45unu'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Users\\zawad\\AppData\\Local\\Programs\\Python\\Launcher\\;C:\\Users\\zawad\\AppData\\Local\\Microsoft\\WindowsApps;D:\\PyCharm 2026.1.1\\bin;C:\\Users\\zawad\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => ''
+    'SERVER_SOFTWARE' => 'Apache/2.4.66 (Win64) OpenSSL/3.0.18 PHP/8.3.30'
+    'SERVER_NAME' => 'smart-inventory.test'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/laragon/www/smart-inventory/web'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/laragon/www/smart-inventory/web'
+    'SERVER_ADMIN' => 'you@example.com'
+    'SCRIPT_FILENAME' => 'C:/laragon/www/smart-inventory/web/index.php'
+    'REMOTE_PORT' => '55371'
+    'REDIRECT_URL' => '/site/contact'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/site/contact'
+    'SCRIPT_NAME' => '/index.php'
+    'PHP_SELF' => '/index.php'
+    'REQUEST_TIME_FLOAT' => 1781805726.6312
+    'REQUEST_TIME' => 1781805726
+]
+2026-06-18 18:07:13 [127.0.0.1][-][663nc9v0n64vo9mojjsfb45unu][error][ParseError] ParseError: syntax error, unexpected token "@", expecting ")" in C:\Users\zawad\OneDrive\Desktop\smart inventory\models\ContactForm.php:55
+Stack trace:
+#0 C:\Users\zawad\OneDrive\Desktop\smart inventory\controllers\SiteController.php(129): yii\BaseYii::autoload('app\\models\\Cont...')
+#1 [internal function]: app\controllers\SiteController->actionContact()
+#2 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\InlineAction.php(60): call_user_func_array(Array, Array)
+#3 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Controller.php(182): yii\base\InlineAction->runWithParams(Array)
+#4 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Module.php(547): yii\base\Controller->runAction('contact', Array)
+#5 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\web\Application.php(105): yii\base\Module->runAction('site/contact', Array)
+#6 C:\Users\zawad\OneDrive\Desktop\smart inventory\vendor\yiisoft\yii2\base\Application.php(382): yii\web\Application->handleRequest(Object(yii\web\Request))
+#7 C:\Users\zawad\OneDrive\Desktop\smart inventory\web\index.php(14): yii\base\Application->run()
+#8 {main}
+2026-06-18 18:07:13 [127.0.0.1][-][663nc9v0n64vo9mojjsfb45unu][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    '_csrf' => 'd56b712b3301fbb087dd8403755fe2ef06c42a7d623883b1849b6d1b12d3176fa:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"dUJarnjqIpGt-_dmhjXFvKMkvvSVaxg1\";}'
+    'PHPSESSID' => '663nc9v0n64vo9mojjsfb45unu'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__returnUrl' => 'http://smart-inventory.test/dashboard/index'
+    '__captcha/site/captcha' => 'oldaaog'
+    '__captcha/site/captchacount' => 1
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'smart-inventory.test'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_REFERER' => 'http://smart-inventory.test/site/contact'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9'
+    'HTTP_COOKIE' => '_csrf=d56b712b3301fbb087dd8403755fe2ef06c42a7d623883b1849b6d1b12d3176fa%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22dUJarnjqIpGt-_dmhjXFvKMkvvSVaxg1%22%3B%7D; PHPSESSID=663nc9v0n64vo9mojjsfb45unu'
+    'PATH' => 'C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Users\\zawad\\AppData\\Local\\Programs\\Python\\Launcher\\;C:\\Users\\zawad\\AppData\\Local\\Microsoft\\WindowsApps;D:\\PyCharm 2026.1.1\\bin;C:\\Users\\zawad\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin'
+    'SystemRoot' => 'C:\\WINDOWS'
+    'COMSPEC' => 'C:\\WINDOWS\\system32\\cmd.exe'
+    'PATHEXT' => '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC'
+    'WINDIR' => 'C:\\WINDOWS'
+    'SERVER_SIGNATURE' => ''
+    'SERVER_SOFTWARE' => 'Apache/2.4.66 (Win64) OpenSSL/3.0.18 PHP/8.3.30'
+    'SERVER_NAME' => 'smart-inventory.test'
+    'SERVER_ADDR' => '127.0.0.1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '127.0.0.1'
+    'DOCUMENT_ROOT' => 'C:/laragon/www/smart-inventory/web'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => 'C:/laragon/www/smart-inventory/web'
+    'SERVER_ADMIN' => 'you@example.com'
+    'SCRIPT_FILENAME' => 'C:/laragon/www/smart-inventory/web/index.php'
+    'REMOTE_PORT' => '55437'
+    'REDIRECT_URL' => '/site/contact'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/site/contact'
+    'SCRIPT_NAME' => '/index.php'
+    'PHP_SELF' => '/index.php'
+    'REQUEST_TIME_FLOAT' => 1781806033.4164
+    'REQUEST_TIME' => 1781806033
+]
